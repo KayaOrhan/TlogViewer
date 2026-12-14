@@ -1,0 +1,9 @@
+build/
+build*/
+.git/
+.qtcreator/
+.agent/
+*.tlog
+teknik-proje.pdf
+*.user
+*.user.*
